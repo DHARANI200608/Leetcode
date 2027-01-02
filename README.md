@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/DHARANI200608/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/DHARANI200608/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/DHARANI200608/Leetcode/tree/master/0202-happy-number) |
+| [0279-perfect-squares](https://github.com/DHARANI200608/Leetcode/tree/master/0279-perfect-squares) |
 | [0412-fizz-buzz](https://github.com/DHARANI200608/Leetcode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/DHARANI200608/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/DHARANI200608/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/DHARANI200608/Leetcode/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DHARANI200608/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/DHARANI200608/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0279-perfect-squares](https://github.com/DHARANI200608/Leetcode/tree/master/0279-perfect-squares) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/DHARANI200608/Leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/DHARANI200608/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/DHARANI200608/Leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
@@ -370,9 +372,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/DHARANI200608/Leetcode/tree/master/0112-path-sum) |
+| [0279-perfect-squares](https://github.com/DHARANI200608/Leetcode/tree/master/0279-perfect-squares) |
 ## Binary Tree
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/DHARANI200608/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/DHARANI200608/Leetcode/tree/master/0112-path-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/DHARANI200608/Leetcode/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/DHARANI200608/Leetcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
